@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@theme {
+  --animate-float: float 10s ease-in-out infinite;
+
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(25px);
+    }
+    50% {
+      transform: translateY(-115px);
+    }
+  }
+}
+
+@theme inline {
+  --color-ink: #2f3033;
+  --font-sans: var(--sans), sans-serif;
+  --font-serif: var(--serif), serif;
+  --animate-marquee: marquee 30s linear infinite;
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
