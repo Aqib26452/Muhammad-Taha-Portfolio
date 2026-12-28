@@ -105,7 +105,7 @@ export default function EngineeringProjects() {
                     <img
                       src={project.image}
                       alt={project.title}
-                      className="aspect-video h-full w-full object-cover "
+                      className="aspect-video h-full w-full object-contains "
                     />
                   )}
                 </div>
