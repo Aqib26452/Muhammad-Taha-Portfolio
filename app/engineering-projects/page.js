@@ -83,7 +83,7 @@ export default function EngineeringProjects() {
             return (
               <div
                 key={project.title}
-                className={`grid grid-cols-1 items-start gap-10 mt-10 md:grid-cols-2 ${
+                className={`grid grid-cols-1 items-center gap-10 mt-10 md:grid-cols-2 ${
                   reverse ? "md:[&>div:first-child]:order-2" : ""
                 }`}
               >
@@ -92,11 +92,11 @@ export default function EngineeringProjects() {
                   {project.video ? (
                     <video
                       src={project.video}
-                      controls
+                      autoPlay
                       muted
                       loop
                       playsInline
-                      preload="metadata"
+                      preload="auto"
                       className="aspect-video h-full w-full object-cover"
                     >
                       Your browser does not support video.
@@ -112,13 +112,13 @@ export default function EngineeringProjects() {
 
                 {/* TEXT */}
                 <div className="w-full text-left">
-                  <h2 className="mb-1 text-[22px] font-semibold leading-tight text-[#999999] md:text-[26px]">
+                  <h2 className="mb-1 text-[25px] font-semibold leading-tight text-[#999999] md:text-[26px]">
                     {project.title}
                   </h2>
-                  <h3 className="mb-4 text-[17px] leading-tight text-[#d64b50] md:text-[19px]">
+                  <h3 className="mb-4 text-[20px] leading-tight text-[#d64b50] md:text-[19px]">
                     {project.subtitle}
                   </h3>
-                  <p className="text-[12px] l ">{project.description}</p>
+                  <p className="text-[16px] l ">{project.description}</p>
 
                   {/* DETAILS BUTTON */}
                   <div className="mt-5 text-right px-5">
