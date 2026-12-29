@@ -20,7 +20,7 @@ export default function Timeline({ title, items }) {
   return (
     <div className={`${jost.className} font-light text-neutral-800 mt-20`}>
       <h2
-        className={`${playfair.className} mb-20 pr-16 text-center text-[54px] italic leading-10`}
+        className={`${playfair.className} mb-20 pr-16 text-center text-5xl italic leading-10`}
       >
         {title}
       </h2>

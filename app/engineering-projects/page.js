@@ -19,14 +19,14 @@ const projects = [
       "I contributed to the design, fabrication, and analysis of a semi-recumbent human-powered tricycle for the ASME e-Human Powered Vehicle Challenge (QN-804). Our team built a 37 kg steel chassis featuring a 130° seat angle, front-wheel steering, rear disc braking, and a competition-grade Roll Protection System (RPS) alongside a pedal-assist hybrid concept. Utilizing SolidWorks, FEA, and CFD, we optimized structural integrity and aerodynamic fairings to deliver a reliable prototype across speed and endurance events.",
   },
   {
-    image: "/image/project3.jpeg",
+    image: "/image/project33.jpeg",
     title: "Toggle Clamp Failure Analysis",
     subtitle: "Mechanics of Materials Project (BSME)",
     description:
       "I performed a design and machine failure analysis on a mechanical toggle clamp assembly to evaluate stress concentrations, displacement, and structural safety under operational loading. Using free-body diagrams to determine internal reaction forces, I modeled the components with AISI materials and conducted static Finite Element Analysis (FEA) in SolidWorks Simulation. The results confirmed that the link strap met the minimum Factor of Safety (FoS ≥ 2), while identifying critical failure zones in the toggle arm, base, and spindle carrier that required redesign and material optimization to satisfy ASME standards.",
   },
   {
-    image: "/image/project4.jpeg",
+    image: "/image/project44.jpeg",
     title: "CFD Analysis of Flow Through a Rotating Region",
     subtitle: "Computational Fluid Dynamics Project (ANSYS Fluent)",
     description:
@@ -34,14 +34,14 @@ const projects = [
   },
   // Placeholder: apna title, text aur image yahan likho
   {
-    image: "/image/project5.jpeg",
+    image: "/image/project55.jpeg",
     title: "PUMA 560 Kinematics & Jacobian Analysis",
     subtitle: "Robotics Project (MATLAB)",
     description:
       "I implemented forward kinematics, inverse kinematics, and Jacobian matrix computation for a 6-DOF PUMA 560 industrial robotic manipulator using MATLAB. Applying the Denavit–Hartenberg (DH) convention, I modeled the complete kinematic chain to determine end-effector position and orientation, then solved the inverse kinematics via kinematic decoupling to separate position and orientation components. Finally, I formulated and computed the 6×6 geometric Jacobian matrix to map joint velocities to linear and angular task-space velocities, providing a foundation for motion control, force analysis, and singularity detection.",
   },
   {
-    image: "/image/project6.jpeg",
+    image: "/image/project66.jpeg",
     title: "2D Area Scanner Bot",
     subtitle: "Robotics & Control Systems Project (Arduino / ESP32)",
     description:
@@ -88,7 +88,7 @@ export default function EngineeringProjects() {
                 }`}
               >
                 {/* MEDIA */}
-                <div className="w-full overflow-hidden rounded-xl bg-gray-100 shadow-2xl">
+                <div className="w-full overflow-hidden  bg-gray-100 shadow-2xl">
                   {project.video ? (
                     <video
                       src={project.video}
@@ -105,20 +105,22 @@ export default function EngineeringProjects() {
                     <img
                       src={project.image}
                       alt={project.title}
-                      className="block h-75 w-full"
+                      className=" h-auto w-full"
                     />
                   )}
                 </div>
 
                 {/* TEXT */}
                 <div className="w-full text-left">
-                  <h2 className="mb-1 text-[25px] font-semibold leading-tight text-[#999999] md:text-[26px]">
+                  <h2 className="mb-1 text-[30px]! font-semibold leading-tight text-[#999999] md:text-[26px]">
                     {project.title}
                   </h2>
-                  <h3 className="mb-4 text-[20px] leading-tight text-[#d64b50] md:text-[19px]">
+                  <h3 className="mb-4 text-[25px] leading-tight text-[#fd040c] md:text-[19px]">
                     {project.subtitle}
                   </h3>
-                  <p className="text-[16px] l ">{project.description}</p>
+                  <p className="text-[20px] text-black ">
+                    {project.description}
+                  </p>
 
                   {/* DETAILS BUTTON */}
                   <div className="mt-5 text-right px-5">
